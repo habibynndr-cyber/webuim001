@@ -98,7 +98,7 @@ class AdminPanelProvider extends PanelProvider
                 ->setDefaultLayout('new-page'),
 
             SpatieTranslatablePlugin::make()
-                ->defaultLocales([config('app.locale')]),
+                ->defaultLocales([config('app.locale', 'id'), config('app.fallback_locale', 'en')]),
 
             FilamentShieldPlugin::make(),
         ];

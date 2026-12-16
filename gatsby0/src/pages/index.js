@@ -25,6 +25,23 @@ const BlogIndex = ({ data, location }) => {
 
   return (
     <Layout location={location} title={siteTitle}>
+      <div className="alert alert-success d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+        <span className="small">
+          <strong>Integrasi CMS aktif:</strong> Konten dari{" "}
+          <code>web-artikel</code> tersedia di rute terpisah.
+        </span>
+        <div className="d-flex flex-wrap gap-2">
+          <Link to="/artikel" className="btn btn-success btn-sm">
+            Portal Artikel →
+          </Link>
+          <Link to="/faq" className="btn btn-outline-success btn-sm">
+            FAQ
+          </Link>
+          <Link to="/library" className="btn btn-outline-success btn-sm">
+            Library
+          </Link>
+        </div>
+      </div>
       <Bio />
       <Progress0 />
       <ol style={{ listStyle: `none` }}>
