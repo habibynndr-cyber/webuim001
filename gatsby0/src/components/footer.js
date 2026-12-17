@@ -23,7 +23,7 @@ const Footer = () => {
           style={{ backgroundColor: "#6351ce" }}
         >
           <div>
-            <span>Connect with us on social networks:</span>
+            <span>Temukan kami di Media Sosial berikut:</span>
           </div>
 
           <div>
@@ -36,7 +36,7 @@ const Footer = () => {
 
         {/* Footer Links */}
         <section>
-          <div className="container text-center text-md-start mt-5">
+          <div className="container-fluid px-4 text-center text-md-start mt-5">
             <div className="row mt-3">
 
               {/* Website Information */}
@@ -55,12 +55,11 @@ const Footer = () => {
                 />
 
                 <p>
-                  A platform for reading informative, educational,
-                  and engaging articles.
+                  webpages berisi artikel fawaid
                 </p>
               </div>
 
-              {/* Categories */}
+              {/* Kategori */}
               <div className="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
                 <h6 className="text-uppercase fw-bold">
                   Categories
@@ -75,10 +74,10 @@ const Footer = () => {
                   }}
                 />
 
-                <p><a href="/artikel" className="text-white">Technology</a></p>
-                <p><a href="/artikel" className="text-white">Education</a></p>
-                <p><a href="/artikel" className="text-white">Science</a></p>
-                <p><a href="/artikel" className="text-white">Lifestyle</a></p>
+                <p><a href="/artikel" className="text-white">Aqidah</a></p>
+                <p><a href="/artikel" className="text-white">Fiqh</a></p>
+                <p><a href="/artikel" className="text-white">Hadits</a></p>
+                <p><a href="/artikel" className="text-white">Akhlak</a></p>
               </div>
 
               {/* Useful Links */}
@@ -96,10 +95,10 @@ const Footer = () => {
                   }}
                 />
 
-                <p><a href="/" className="text-white">Home</a></p>
-                <p><a href="/artikel" className="text-white">Articles</a></p>
+                <p><a href="/" className="text-white">Menu</a></p>
+                <p><a href="/artikel" className="text-white">Artikel</a></p>
                 <p><a href="/faq" className="text-white">FAQ</a></p>
-                <p><a href="/library" className="text-white">Library</a></p>
+                <p><a href="/library" className="text-white">Kegiatan</a></p>
               </div>
 
               {/* Contact */}
@@ -117,9 +116,9 @@ const Footer = () => {
                   }}
                 />
 
-                <p>Address: Your Address</p>
-                <p>Email: info@example.com</p>
-                <p>Phone: +01 234 567 88</p>
+                <p>Address: Purwokerto, Banyumas</p>
+                <p>Email: latief@gmail.com</p>
+                <p>Phone: +6289 8729 88</p>
               </div>
 
             </div>
@@ -131,7 +130,7 @@ const Footer = () => {
           className="text-center p-3"
           style={{ backgroundColor: "rgba(0, 0, 0, 0.2)" }}
         >
-          © {new Date().getFullYear()} Website Artikel. All rights reserved.
+          © {new Date().getFullYear()} Barlingmascakeb. Hak Cipta Dilindungi.
         </div>
 
       </footer>

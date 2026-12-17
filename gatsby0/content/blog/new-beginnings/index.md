@@ -1,108 +1,41 @@
 ---
-title: New Beginnings
+title: KAPOLRES PURBALINGGA SOSIALISASIKAN KAMTIBMAS DI TUNAS ILMU
 date: "2015-05-28T22:40:32.169Z"
-description: This is a custom description for SEO and Open Graph purposes, rather than the default generated excerpt. Simply add a description field to the frontmatter.
+description: SOSIALISASI KAMTIBMAS DI TUNAS ILMU
 ---
 
-Far far away, behind the word mountains, far from the countries Vokalia and
-Consonantia, there live the blind texts. Separated they live in Bookmarksgrove
-right at the coast of the Semantics, a large language ocean. A small river named
-Duden flows by their place and supplies it with the necessary regelialia.
+*Purbalingga, 12 November 2024* – Dalam suasana khidmat pasca sholat Dzuhur, Kapolres Purbalingga, AKBP Rosyid Hartanto, S.H., S.I., menyambangi Pondok Pesantren Tunas Ilmu Purbalingga, tepatnya di Masjid Manarul Ilmi. Kunjungan istimewa ini disambut hangat oleh pengasuh pondok, Ustadz Abdullah Zaen, Lc., M.A.
 
-## On deer horse aboard tritely yikes and much
+Sosialisasi yang diadakan ini bertujuan untuk memberikan pemahaman kepada para santri, khususnya mereka yang tergabung dalam PKBM Griya Quran Tunas Ilmu, tentang pentingnya menjaga keamanan dan ketertiban masyarakat (kamtibmas). Dalam kesempatan tersebut, Kapolres memberikan pesan khusus kepada generasi muda.
 
-The Big Oxmox advised her not to do so, because there were thousands of bad
-Commas, wild Question Marks and devious Semikoli, but the Little Blind Text
-didn’t listen. She packed her seven versalia, put her initial into the belt and
-made herself on the way.
+“Saya berharap para santri terus semangat dalam menuntut ilmu agama. Ilmu agama akan menjadi benteng yang kuat bagi kalian dalam menghadapi berbagai godaan zaman sekarang,” ujar Kapolres.
 
-- This however showed weasel
-- Well uncritical so misled
-  - this is very interesting
-- Goodness much until that fluid owl
+Lebih lanjut, Kapolres juga menyoroti berbagai permasalahan yang kerap dihadapi oleh remaja saat ini, seperti pergaulan bebas, tawuran, penyalahgunaan narkoba, hingga dampak negatif dari game online. Beliau mengingatkan bahaya dari tindakan-tindakan tersebut dan mengajak para santri untuk menjauhinya.
 
-When she reached the first hills of the **Italic Mountains**, she had a last
-view back on the skyline of her hometown _Bookmarksgrove_, the headline of
-[Alphabet Village](http://google.com) and the subline of her own road, the Line
-Lane. Pityful a rhetoric question ran over her cheek, then she continued her
-way. On her way she met a copy.
+Kehadiran Kapolres di tengah-tengah santri bukan hanya sekadar memberikan ceramah, namun juga sebagai bentuk sinergi antara pihak kepolisian dengan pondok pesantren. Dengan adanya sosialisasi ini, diharapkan para santri dapat menjadi agen perubahan di lingkungannya, ikut serta dalam menjaga keamanan dan ketertiban.
 
-### Overlaid the jeepers uselessly much excluding
+Acara sosialisasi ini juga dihadiri oleh Wakapolres Kompol Donni Krestanto, Kapolsek Kalimanah AKP Mubarok, dan Kepala Desa Kedungwuluh Bapak Kamda. Kehadiran mereka semakin memperkuat komitmen bersama untuk menciptakan lingkungan yang aman dan kondusif.
 
-But nothing the copy said could convince her and so it didn’t take long until a
-few insidious Copy Writers ambushed her, made her drunk with
-[Longe and Parole](http://google.com) and dragged her into their agency, where
-they abused her for their projects again and again. And if she hasn’t been
-rewritten, then they are still using her.
+Selain memberikan pesan moral, Kapolres Purbalingga juga memberikan tips praktis mengenai cara menjaga keamanan dan ketertiban di lingkungan masjid dan pondok pesantren. “Salah satu cara efektif adalah dengan membentuk komunitas pengajian,” ujar Kapolres. “Dengan aktif dalam kegiatan keagamaan, para santri akan terhindar dari pengaruh negatif pergaulan bebas.”
 
-> Far far away, behind the word mountains, far from the countries Vokalia and
-> Consonantia, there live the blind texts. Separated they live in Bookmarksgrove
-> right at the coast of the Semantics, a large language ocean.
+Kapolres menekankan pentingnya sinergi antara pihak kepolisian dan pihak pondok pesantren dalam menjaga kamtibmas. “Ini bukan hanya tugas polisi semata, tetapi juga tanggung jawab bersama,” tegas Kapolres. Para pengasuh, guru, dan asatidz memiliki peran yang sangat penting dalam memberikan pemahaman kepada santri tentang pentingnya menjaga ketertiban. “Para asatidz harus sering memberikan pengajaran tentang kamtibmas dari sudut pandang agama,” imbuhnya.
 
-It is a paradisematic country, in which roasted parts of sentences fly into your
-mouth. Even the all-powerful Pointing has no control about the blind texts it is
-an almost unorthographic life One day however a small line of blind text by the
-name of Lorem Ipsum decided to leave for the far World of Grammar.
+Dalam kesempatan tersebut, Kapolres Purbalingga juga menyoroti tantangan yang semakin kompleks dalam menjaga Kamtibmas, khususnya di kalangan generasi muda. Salah satu tantangan terbesar adalah maraknya penggunaan media sosial.
 
-### According a funnily until pre-set or arrogant well cheerful
+“Media sosial memiliki dampak yang sangat besar dalam kehidupan kita. Namun, jika tidak digunakan dengan bijak, media sosial justru dapat menjadi sumber masalah,” ungkap Kapolres. Beliau mencontohkan kasus-kasus seperti kenakalan remaja, pergaulan bebas, hingga tindak pidana yang berawal dari interaksi di dunia maya.
 
-The Big Oxmox advised her not to do so, because there were thousands of bad
-Commas, wild Question Marks and devious Semikoli, but the Little Blind Text
-didn’t listen. She packed her seven versalia, put her initial into the belt and
-made herself on the way.
+Selain itu, Kapolres juga menyoroti masalah sosial lainnya yang menjadi perhatian, seperti tingginya angka anak yang lahir tanpa ayah dan kasus pernikahan dini. “Ini semua merupakan dampak dari penggunaan media sosial yang tidak sehat,” tegas Kapolres.
 
-1.  So baboon this
-2.  Mounted militant weasel gregariously admonishingly straightly hey
-3.  Dear foresaw hungry and much some overhung
-4.  Rash opossum less because less some amid besides yikes jeepers frenetic
-    impassive fruitlessly shut
+Kapolres juga memberikan perhatian terhadap beberapa kasus aktual yang sering terjadi di kalangan remaja, seperti tawuran antar pelajar dan peredaran narkoba di kalangan anak di bawah umur. “Permasalahan ini sangat memprihatinkan. Kita harus bertindak cepat untuk mencegah terjadinya hal-hal yang tidak diinginkan,” imbuhnya.
 
-When she reached the first hills of the Italic Mountains, she had a last view
-back on the skyline of her hometown Bookmarksgrove, the headline of Alphabet
-Village and the subline of her own road, the Line Lane. Pityful a rhetoric
-question ran over her cheek, then she continued her way. On her way she met a
-copy.
+Kapolres berharap agar masjid dapat menjadi pusat kegiatan masyarakat yang positif dan kondusif. “Masjid tidak hanya sebagai tempat ibadah, tetapi juga sebagai pusat pendidikan dan sosial. Dengan demikian, masjid dapat menjadi benteng bagi masyarakat dalam menghadapi berbagai tantangan zaman,” ujarnya.
 
-> The copy warned the Little Blind Text, that where it came from it would have
-> been rewritten a thousand times and everything that was left from its origin
-> would be the word "and" and the Little Blind Text should turn around and
-> return to its own, safe country.
+Dedi Purwanto, penyiar radio Insani 88.8 FM yang juga hadir dalam acara tersebut, turut memberikan tanggapannya. “Luar biasa, memberikan vibes positif tatkala datang ke masjid. Tentunya kunjungan ini bagi saya suatu kehormatan untuk warga Pondok Pesantren Tunas Ilmu,” ungkapnya.
 
-But nothing the copy said could convince her and so it didn’t take long until a
-few insidious Copy Writers ambushed her, made her drunk with Longe and Parole
-and dragged her into their agency, where they abused her for their projects
-again and again. And if she hasn’t been rewritten, then they are still using
-her. Far far away, behind the word mountains, far from the countries Vokalia and
-Consonantia, there live the blind texts.
+Pesan yang paling berkesan dari sosialisasi yang disampaikan Kapolres, menurut Dedi, adalah pentingnya ilmu agama. “Ilmu agama sangat penting untuk kita pelajari agar bisa menghindari pergaulan bebas yang sangat masif sekarang ini,” tegasnya.
 
-#### Silent delightfully including because before one up barring chameleon
+Sebagai bentuk apresiasi atas peran masjid dalam menjaga kamtibmas, Kapolres menyerahkan seperangkat alat sholat dan al-Qur’an kepada Masjid Manarul Ilmi. “Semoga alat sholat ini dapat bermanfaat bagi jamaah,” ucap Kapolres.
 
-Separated they live in Bookmarksgrove right at the coast of the Semantics, a
-large language ocean. A small river named Duden flows by their place and
-supplies it with the necessary regelialia. It is a paradisematic country, in
-which roasted parts of sentences fly into your mouth.
+Selain itu, Polres Purbalingga juga memberikan bantuan berupa beras kepada Pondok Pesantren Tunas Ilmu. Bantuan ini diharapkan dapat meringankan beban pondok pesantren dalam memenuhi kebutuhan sehari-hari.
 
-Even the all-powerful Pointing has no control about the blind texts it is an
-almost unorthographic life One day however a small line of blind text by the
-name of Lorem Ipsum decided to leave for the far World of Grammar. The Big Oxmox
-advised her not to do so, because there were thousands of bad Commas, wild
-Question Marks and devious Semikoli, but the Little Blind Text didn’t listen.
-
-##### Wherever far wow thus a squirrel raccoon jeez jaguar this from along
-
-She packed her seven versalia, put her initial into the belt and made herself on
-the way. When she reached the first hills of the Italic Mountains, she had a
-last view back on the skyline of her hometown Bookmarksgrove, the headline of
-Alphabet Village and the subline of her own road, the Line Lane. Pityful a
-rhetoric question ran over her cheek, then she continued her way. On her way she
-met a copy.
-
-###### Slapped cozy a that lightheartedly and far
-
-The copy warned the Little Blind Text, that where it came from it would have
-been rewritten a thousand times and everything that was left from its origin
-would be the word "and" and the Little Blind Text should turn around and return
-to its own, safe country. But nothing the copy said could convince her and so it
-didn’t take long until a few insidious Copy Writers ambushed her, made her drunk
-with Longe and Parole and dragged her into their agency, where they abused her
-for their projects again and again.
+Reporter: Septian Dwi Cahyo

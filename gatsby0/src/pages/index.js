@@ -4,7 +4,8 @@ import { Link, graphql } from "gatsby"
 import Bio from "../components/bio"
 import Layout from "../components/layout"
 import Seo from "../components/seo"
-import Progress0 from "../components/progress0";
+//import Progress0 from "../components/progress0";
+
 import Footer from "../components/footer"
 
 const BlogIndex = ({ data, location }) => {
@@ -28,23 +29,23 @@ const BlogIndex = ({ data, location }) => {
     <Layout location={location} title={siteTitle}>
       <div className="alert alert-success d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
         <span className="small">
-          <strong>Integrasi CMS aktif:</strong> Konten dari{" "}
-          <code>web-artikel</code> tersedia di rute terpisah.
+          <strong>BARLINGMASCAKEB ARTICLE WEBPAGES </strong>kumpulan artikel{" "}
+          <code>fawaid</code> nasihat
         </span>
         <div className="d-flex flex-wrap gap-2">
           <Link to="/artikel" className="btn btn-success btn-sm">
-            Portal Artikel →
+              BAGIAN ARTIKEL →
           </Link>
           <Link to="/faq" className="btn btn-outline-success btn-sm">
             FAQ
           </Link>
           <Link to="/library" className="btn btn-outline-success btn-sm">
-            Library
+            TENTANG KAMI
           </Link>
         </div>
       </div>
       <Bio />
-      <Progress0 />
+     
       <ol style={{ listStyle: `none` }}>
         {posts.map(post => {
           const title = post.frontmatter.title || post.fields.slug
@@ -77,7 +78,7 @@ const BlogIndex = ({ data, location }) => {
           )
         })}
       </ol>
-       <Footer />
+       
     </Layout>
   )
 }

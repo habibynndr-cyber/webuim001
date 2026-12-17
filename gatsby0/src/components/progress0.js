@@ -1,12 +1,15 @@
 
-import React from "react";
+
+/*
+
+  import React from "react";
 
 const Progress0 = () => {
   return (
     <div className="container mt-5">
       <h3 className="mb-4">Progress Bar Bootstrap</h3>
 
-      {/* Basic Progress */}
+      
       <p>Basic Progress</p>
       <div className="progress mb-3">
         <div className="progress-bar" style={{ width: "25%" }}>
@@ -14,7 +17,7 @@ const Progress0 = () => {
         </div>
       </div>
 
-      {/* Different Colors */}
+      
       <p>Success</p>
       <div className="progress mb-3">
         <div className="progress-bar bg-success" style={{ width: "40%" }}>
@@ -43,7 +46,7 @@ const Progress0 = () => {
         </div>
       </div>
 
-      {/* Striped */}
+      
       <p>Striped Progress</p>
       <div className="progress mb-3">
         <div className="progress-bar progress-bar-striped bg-success"
@@ -52,7 +55,7 @@ const Progress0 = () => {
         </div>
       </div>
 
-      {/* Animated */}
+      
       <p>Animated Progress</p>
       <div className="progress mb-3">
         <div className="progress-bar progress-bar-striped progress-bar-animated"
@@ -61,7 +64,7 @@ const Progress0 = () => {
         </div>
       </div>
 
-      {/* Multiple Bars */}
+      
       <p>Multiple Progress Bars</p>
       <div className="progress mb-3">
         <div className="progress-bar" style={{ width: "30%" }}>30%</div>
@@ -73,3 +76,5 @@ const Progress0 = () => {
 };
 
 export default Progress0;
+
+*/

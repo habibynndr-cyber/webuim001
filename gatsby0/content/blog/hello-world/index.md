@@ -1,8 +1,40 @@
 ---
-title: Hello World
+title: LAUTAN JAMAAH PADATI MASJID MANARUL ILMI
 date: "2015-05-01T22:12:03.284Z"
-description: "Hello World"
+description: LAUTAN JAMAAH PADATI MASJID MANARUL ILMI
 ---
+
+Purbalingga – Masjid Manarul Ilmi Purbalingga dipadati ribuan jamaah dari berbagai penjuru pada Ahad, 24 Sya’ban 1446 H atau 23 Februari 2025. Mereka hadir untuk mengikuti tabligh akbar bertema “Keindahan Ahlussunnah dalam Menjaga Keutuhan NKRI”, yang diselenggarakan dalam rangka menyambut bulan suci Ramadhan 1446 H.
+
+Acara yang diinisiasi oleh Yayasan Utsman Bin Affan Purbalingga, DKM Utsman Bin Affan Pasar Segamas Purbalingga, Takmir Masjid Agung Daarusalaam Purbalingga, Pemuda Daarusalaam Purbalingga, Pondok Pesantren Tunas Ilmu Purbalingga, Masjid Manarul Ilmi Purbalingga, dan Yayasan Nashirus Sunnah Purbalingga ini, bertujuan untuk menyampaikan pesan bahwa aqidah Ahlussunnah wal Jama’ah turut berperan penting dalam menjaga keutuhan Negara Kesatuan Republik Indonesia (NKRI).
+
+Ustadz Abdullah Zaen, Lc., M.A., pengasuh Pondok Pesantren Tunas Ilmu, tampil sebagai penceramah utama dalam acara tersebut. Dalam ceramahnya, beliau mengupas tuntas tema “Keindahan Ahlussunnah”, dengan fokus pada: Ahlussunnah bersumber dari Al-Qur’an, Sunnah, dan Ijma’, ajaran Ahlussunnah sesuai dengan fitrah manusia, Akidah Ahlussunnah memberikan ruang yang proporsional untuk akal, Ahlussunnah mengakomodir perasaan manusia secara seimbang, dan Ahlussunnah berpartisipasi aktif dalam mewujudkan negara yang ideal.
+
+Dengan perkiraan kehadiran sekitar 1.500 jamaah putra dan putri, panitia telah melakukan persiapan khusus untuk menampung jumlah peserta yang besar. Jamaah putra diprioritaskan untuk menempati Masjid Manarul Ilmi, sementara jamaah putri ditempatkan di gedung baru dan beberapa kelas di Gedung Griya Quran.
+
+Kelancaran lalu lintas selama tabligh akbar berlangsung menjadi perhatian utama. Nur Unjung Raharjo, provos KOKAM PDM Purbalingga, memastikan bahwa keseluruhan proses lalu lintas aman terkendali. KOKAM mengerahkan 5 personel, dibantu 2 personel dari Hansip Desa Kedungwuluh, serta dukungan dari TNI/POLRI.
+
+“Kami berupaya semaksimal mungkin untuk memastikan kelancaran lalu lintas agar jamaah dapat hadir dan pulang dengan aman dan nyaman,” ujar Nur Unjung Raharjo.
+
+Tabligh akbar “Keindahan Ahlussunnah dalam Menjaga Keutuhan NKRI” tidak hanya dihadiri oleh ribuan jamaah, tetapi juga diliput oleh berbagai media massa. Radio Insani Purbalingga, Yufid TV, UAZ Channel, Utsman TV, Rodja TV dan Lentera Istiqomah turut berpartisipasi dalam menyebarkan informasi dan siaran langsung acara tersebut.
+
+Selain itu, acara ini juga dimeriahkan dengan kegiatan sosial dan bazzar berupa stand dari berbagai divisi di Pondok Pesantren Tunas Ilmu, yang menawarkan berbagai produk dan layanan.
+
+Meskipun acara berjalan lancar, panitia menghadapi beberapa kendala, terutama terkait dengan penempatan jamaah putri. “Kami sempat kerepotan karena jumlah jamaah putri melebihi perkiraan, sehingga kami harus membuka ruang kelas tambahan secara dadakan,” ungkap Ustadz Mulyanto selaku ketua panitia.
+
+Salah satu pembeda khusus dari tabligh akbar ini adalah perpindahan lokasi acara. “Awalnya, kami berencana mengadakan acara di Masjid Agung Daarusalaam Purbalingga. Namun, Qoddarullah, kami pindahkan ke Masjid Manarul Ilmi untuk memakmurkan masjid tersebut,” jelas panitia.
+
+Setelah acara selesai, panitia melakukan evaluasi untuk menilai keberhasilan acara. “Kami akan mempertahankan hal-hal yang sudah baik dan memperbaiki kekurangan yang ada agar acara selanjutnya bisa lebih baik lagi,” jelas panitia.
+
+Tabligh akbar “Keindahan Ahlussunnah dalam Menjaga Keutuhan NKRI” mendapatkan dukungan penuh dari para takmir masjid dan penggiat dakwah di Purbalingga.
+
+“Kami bersyukur atas dukungan penuh dari para takmir masjid dan penggiat dakwah. Solidaritas ini menjadi salah satu kekuatan utama dalam penyelenggaraan acara ini,” ungkap Ustadz Mulyanto.
+
+Kontributor: Septian Dwi Cahyo
+
+
+
+IIIIIIIIIIIIIIIIIII
 
 This is my first post on my new fake blog! How exciting!
 

@@ -329,3 +329,22 @@ a:focus {
     list-style-position: inside;
   }
 }
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+footer {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.global-wrapper {
+  max-width: var(--maxWidth-wrapper);
+  margin-left: auto;
+  margin-right: auto;
+}
