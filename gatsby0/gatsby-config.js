@@ -9,7 +9,7 @@
  */
 module.exports = {
   siteMetadata: {
-    title: `BARLINGMASCAKEB BLOG ARTIKEL`,
+    //title: ``,
     author: {
       name: `Muhammad Zaky`,
       summary: `Mahasiswa Universitas Islam Madinah`,

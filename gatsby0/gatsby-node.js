@@ -107,7 +107,7 @@ exports.sourceNodes = async ({
 }) => {
   const { createNode } = actions
 
-  const apiUrl = (process.env.CMS_API_URL || `http://127.0.0.1:8000/api/v1`).trim()
+  const apiUrl = (process.env.CMS_API_URL || `http://127.0.0.1:8001/api/v1`).trim()
   const apiKey = (process.env.CMS_API_KEY || ``).trim()
   const locale = (process.env.CMS_LOCALE || `id`).trim()
   const strictMode = String(process.env.CMS_STRICT || `false`).toLowerCase() === `true`

@@ -4,6 +4,7 @@ import CmsLayout from "../components/cms/CmsLayout"
 import CmsImage from "../components/cms/CmsImage"
 import Seo from "../components/seo"
 
+
 const LibraryPage = ({ data, location }) => {
   const allLibraries = React.useMemo(
     () => data.allCmsLibrary?.nodes || [],

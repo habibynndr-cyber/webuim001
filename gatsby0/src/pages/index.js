@@ -7,6 +7,7 @@ import Seo from "../components/seo"
 //import Progress0 from "../components/progress0";
 
 import Footer from "../components/footer"
+import Hero from "../components/hero"
 
 const BlogIndex = ({ data, location }) => {
   const siteTitle = data.site.siteMetadata?.title || `Title`
@@ -27,6 +28,9 @@ const BlogIndex = ({ data, location }) => {
 
   return (
     <Layout location={location} title={siteTitle}>
+
+      <Hero />
+
       <div className="alert alert-success d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
         <span className="small">
           <strong>BARLINGMASCAKEB ARTICLE WEBPAGES </strong>kumpulan artikel{" "}
@@ -90,7 +94,8 @@ export default BlogIndex
  *
  * See: https://www.gatsbyjs.com/docs/reference/built-in-components/gatsby-head/
  */
-export const Head = () => <Seo title="All posts" />
+
+//export const Head = () => <Seo title="All posts" />
 
 export const pageQuery = graphql`
   {

@@ -2,6 +2,7 @@ import * as React from "react"
 import { Link } from "gatsby"
 import Header from "./Header"
 import Footer from "./footer"
+import Navbar from "./Navbar"
 
 const Layout = ({ location, title, children }) => {
   const rootPath = `${__PATH_PREFIX__}/`
@@ -24,6 +25,7 @@ const Layout = ({ location, title, children }) => {
 
   return (
     <>
+      <Navbar />
       <Header location={location} brand={title} />
       <div className="global-wrapper" data-is-root-path={isRootPath}>
         <header className="global-header">{header}</header>
