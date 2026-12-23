@@ -1,140 +1,140 @@
-
 import React from "react"
+import { Link } from "gatsby"
+import { FaInstagram, FaFacebook, FaTelegram } from "react-icons/fa6"
+
+const SOCIAL_LINKS = [
+  { label: "Facebook", href: "#facebook", icon: <FaFacebook size="2rem" aria-hidden="true" /> },
+  { label: "Instagram", href: "#instagram", icon: <FaInstagram size="2rem" aria-hidden="true" /> },
+  { label: "Telegram", href: "#telegram", icon: <FaTelegram size="2rem" aria-hidden="true" /> },
+]
+
+const CATEGORIES = [
+  { label: "Aqidah", to: "/artikel" },
+  { label: "Fiqh", to: "/artikel" },
+  { label: "Manhaj", to: "/artikel" },
+  { label: "Hadits", to: "/artikel" },
+  { label: "Alquran", to: "/artikel" },
+  { label: "Sirah", to: "/artikel" },
+  { label: "Adab", to: "/artikel" },
+]
+
+const USEFUL_LINKS = [
+  { label: "Menu", to: "/" },
+  { label: "Artikel", to: "/artikel" },
+  { label: "FAQ", to: "/faq" },
+  { label: "Kegiatan", to: "/library" },
+]
+
+const CONTACT_ITEMS = [
+  "Address: Purwokerto, Banyumas",
+  "Email: latief@gmail.com",
+  "Phone: +6289 8729 88",
+]
+
+const FooterHeading = ({ title }) => (
+  <>
+    <h6 className="text-uppercase text-white fw-bold">{title}</h6>
+    <hr
+      className="mb-4 mt-0 d-inline-block mx-auto"
+      style={{
+        width: "60px",
+        backgroundColor: "#7c4dff",
+        height: "2px",
+      }}
+    />
+  </>
+)
 
 const Footer = () => {
   return (
-    
+    <footer
+      className="text-center text-lg-start text-white w-100"
+      style={{
+        backgroundColor: "#1c2331",
+        margin: 0,
+        padding: 0,
+        borderTop: "7px solid #0f766e",
+      }}
+    >
+      {/* Footer Links */}
+      <section>
+        <div className="container-fluid px-4 text-center text-md-start pt-4">
+          <div className="row mt-3">
+            {/* Website Information */}
+            <div className="col-md-6 col-lg-3 mx-auto mb-4">
+              <FooterHeading title="Website Artikel" />
+              <p className="mb-0">webpages berisi artikel fawaid</p>
+            </div>
 
-      
-      <footer
-        className="text-center text-lg-start text-white w-100"
-        style={{
+            {/* Kategori */}
+            <div className="col-md-6 col-lg-2 mx-auto mb-4">
+              <FooterHeading title="Categories" />
+              <ul className="list-unstyled d-flex flex-column gap-2 mb-0">
+                {CATEGORIES.map(({ label, to }) => (
+                  <li key={label} className="mb-0">
+                    <Link to={to} className="text-white">
+                      {label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
 
-         backgroundColor: "#1c2331" ,
-         margin: 0,
-         padding: 0,
-            
-        }}
-      >
+            {/* Useful Links */}
+            <div className="col-md-4 col-lg-2 mx-auto mb-4">
+              <FooterHeading title="Useful Links" />
+              <ul className="list-unstyled d-flex flex-column gap-2 mb-0">
+                {USEFUL_LINKS.map(({ label, to }) => (
+                  <li key={label} className="mb-0">
+                    <Link to={to} className="text-white">
+                      {label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
 
-        {/* Social Media */}
-        <section
-          className="d-flex justify-content-between align-items-center flex-wrap gap-3 p-4"
-          style={{ backgroundColor: "#6351ce" }}
-        >
-          <div>
-            <span>Temukan kami di Media Sosial berikut:</span>
-          </div>
+            {/* Contact */}
+            <div className="col-md-4 col-lg-3 mx-auto mb-4">
+              <FooterHeading title="Contact" />
+              <ul className="list-unstyled d-flex flex-column gap-2 mb-0">
+                {CONTACT_ITEMS.map(item => (
+                  <li key={item} className="mb-0">
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
 
-          <div>
-            <a href="#facebook" className="text-white me-4">Facebook</a>
-            <a href="#twitter" className="text-white me-4">Twitter</a>
-            <a href="#instagram" className="text-white me-4">Instagram</a>
-            <a href="#github" className="text-white">GitHub</a>
-          </div>
-        </section>
-
-        {/* Footer Links */}
-        <section>
-          <div className="container-fluid px-4 text-center text-md-start mt-5">
-            <div className="row mt-3">
-
-              {/* Website Information */}
-              <div className="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
-                <h6 className="text-uppercase fw-bold">
-                  Website Artikel
-                </h6>
-
-                <hr
-                  className="mb-4 mt-0 d-inline-block mx-auto"
-                  style={{
-                    width: "60px",
-                    backgroundColor: "#7c4dff",
-                    height: "2px",
-                  }}
-                />
-
-                <p>
-                  webpages berisi artikel fawaid
-                </p>
-              </div>
-
-              {/* Kategori */}
-              <div className="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
-                <h6 className="text-uppercase fw-bold">
-                  Categories
-                </h6>
-
-                <hr
-                  className="mb-4 mt-0 d-inline-block mx-auto"
-                  style={{
-                    width: "60px",
-                    backgroundColor: "#7c4dff",
-                    height: "2px",
-                  }}
-                />
-
-                <p><a href="/artikel" className="text-white">Aqidah</a></p>
-                <p><a href="/artikel" className="text-white">Fiqh</a></p>
-                <p><a href="/artikel" className="text-white">Hadits</a></p>
-                <p><a href="/artikel" className="text-white">Akhlak</a></p>
-              </div>
-
-              {/* Useful Links */}
-              <div className="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
-                <h6 className="text-uppercase fw-bold">
-                  Useful Links
-                </h6>
-
-                <hr
-                  className="mb-4 mt-0 d-inline-block mx-auto"
-                  style={{
-                    width: "60px",
-                    backgroundColor: "#7c4dff",
-                    height: "2px",
-                  }}
-                />
-
-                <p><a href="/" className="text-white">Menu</a></p>
-                <p><a href="/artikel" className="text-white">Artikel</a></p>
-                <p><a href="/faq" className="text-white">FAQ</a></p>
-                <p><a href="/library" className="text-white">Kegiatan</a></p>
-              </div>
-
-              {/* Contact */}
-              <div className="col-md-4 col-lg-3 col-xl-3 mx-auto mb-4">
-                <h6 className="text-uppercase fw-bold">
-                  Contact
-                </h6>
-
-                <hr
-                  className="mb-4 mt-0 d-inline-block mx-auto"
-                  style={{
-                    width: "60px",
-                    backgroundColor: "#7c4dff",
-                    height: "2px",
-                  }}
-                />
-
-                <p>Address: Purwokerto, Banyumas</p>
-                <p>Email: latief@gmail.com</p>
-                <p>Phone: +6289 8729 88</p>
-              </div>
-
+            {/* Social Media */}
+            <div className="col-md-4 col-lg-2 mx-auto mb-4">
+              <FooterHeading title="Social Media" />
+              <ul className="list-unstyled d-flex flex-column gap-2 mb-0">
+                {SOCIAL_LINKS.map(({ label, href, icon }) => (
+                  <li key={label} className="mb-0">
+                    <a
+                      href={href}
+                      className="text-white d-inline-flex align-items-center gap-3"
+                    >
+                      {icon}
+                      <span>{label}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
-        </section>
-
-        {/* Copyright */}
-        <div
-          className="text-center p-3"
-          style={{ backgroundColor: "rgba(0, 0, 0, 0.2)" }}
-        >
-          © {new Date().getFullYear()} Barlingmascakeb. Hak Cipta Dilindungi.
         </div>
+      </section>
 
-      </footer>
-    
+      {/* Copyright */}
+      <div
+        className="text-center p-3"
+        style={{ backgroundColor: "rgba(0, 0, 0, 0.2)" }}
+      >
+        © {new Date().getFullYear()} Barlingmascakeb. Hak Cipta Dilindungi.
+      </div>
+    </footer>
   )
 }
 
