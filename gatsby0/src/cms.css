@@ -4,6 +4,12 @@
   z-index: 1030;
 }
 
+.site-header .navbar {
+  --bs-navbar-color: #334155;
+  --bs-navbar-hover-color: #0f766e;
+  --bs-navbar-active-color: #0f766e;
+}
+
 .site-header ul,
 .site-header li {
   margin: 0;
@@ -11,20 +17,81 @@
   list-style: none;
 }
 
-.site-header .nav-link {
+.site-header .nav-link,
+.site-header button.nav-link {
+  display: block;
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: var(--lineHeight-normal, 1.5);
   color: #334155;
   font-weight: 500;
   text-decoration: none;
+  background-color: transparent;
+}
+
+.site-header button.nav-link {
+  cursor: pointer;
 }
 
 .site-header .nav-link:hover,
-.site-header .nav-link:focus {
+.site-header .nav-link:focus,
+.site-header button.nav-link:hover,
+.site-header button.nav-link:focus,
+.site-header .nav-link.show,
+.site-header .dropdown-toggle[aria-expanded="true"] {
   color: #0f766e;
 }
 
-.site-header .nav-link.active {
+.site-header .nav-link.active,
+.site-header button.nav-link.active {
   font-weight: 600;
   color: #0f766e;
+}
+
+.site-header .dropdown-menu {
+  --bs-dropdown-bg: #ffffff;
+  --bs-dropdown-color: #334155;
+  --bs-dropdown-link-color: #334155;
+  --bs-dropdown-link-hover-color: #0f766e;
+  --bs-dropdown-link-hover-bg: #f0fdfa;
+  --bs-dropdown-link-active-color: #0f766e;
+  --bs-dropdown-link-active-bg: #f0fdfa;
+  background-color: #ffffff;
+  padding: 0.4rem 0;
+  min-width: 13rem;
+  max-height: 60vh;
+  overflow-y: auto;
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  border-radius: 0.65rem;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+}
+
+.site-header .dropdown-item {
+  padding: 0.45rem 1rem;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #334155;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+.site-header .dropdown-item:hover,
+.site-header .dropdown-item:focus {
+  background-color: #f0fdfa;
+  color: #0f766e;
+}
+
+.site-header .dropdown-item.active,
+.site-header .dropdown-item:active {
+  background-color: #f0fdfa;
+  color: #0f766e;
+  font-weight: 600;
+}
+
+.site-header .dropdown-item.active .badge,
+.site-header .dropdown-item:active .badge {
+  background-color: #ccfbf1 !important;
+  color: #0f766e !important;
 }
 
 /* Styling khusus halaman Portal CMS (Bootstrap 5) agar terisolasi dari starter style.css */

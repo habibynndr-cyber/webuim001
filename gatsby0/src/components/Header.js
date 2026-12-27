@@ -45,7 +45,7 @@ const Header = ({ location, brand }) => {
     }
   `)
 
-  // Tutup dropdown submenu saat klik di luar header
+  // Tutup dropdown submenu saat klik di luar header atau tekan Escape
   React.useEffect(() => {
     const handleClickOutside = event => {
       if (navRef.current && !navRef.current.contains(event.target)) {
@@ -53,8 +53,18 @@ const Header = ({ location, brand }) => {
       }
     }
 
+    const handleKeyDown = event => {
+      if (event.key === "Escape") {
+        setOpenDropdown(null)
+      }
+    }
+
     document.addEventListener("mousedown", handleClickOutside)
-    return () => document.removeEventListener("mousedown", handleClickOutside)
+    document.addEventListener("keydown", handleKeyDown)
+    return () => {
+      document.removeEventListener("mousedown", handleClickOutside)
+      document.removeEventListener("keydown", handleKeyDown)
+    }
   }, [])
 
   const brandName = brand || data.site?.siteMetadata?.title || "Portal Artikel"
@@ -69,21 +79,13 @@ const Header = ({ location, brand }) => {
       return DEFAULT_NAV_ITEMS
     }
 
-    const hasHomeLink = primaryNav.items.some(item => item.url === "/")
-    if (hasHomeLink) {
-      return primaryNav.items
-    }
-
-    return [
-      { label: "Beranda", url: "/", target: "_self", children: [] },
-      ...primaryNav.items,
-    ]
+    return primaryNav.items
   }, [primaryNav])
 
   const currentPath = location?.pathname || ""
 
   const isPathActive = url => {
-    if (!url) return false
+    if (!url || url === "#") return false
     const cleanCurrent = currentPath.replace(/\/+$/, "") || "/"
     const cleanTarget = url.replace(/\/+$/, "") || "/"
     if (cleanTarget === "/") {
@@ -160,13 +162,17 @@ const Header = ({ location, brand }) => {
           <div
             className={`collapse navbar-collapse${menuOpen ? " show" : ""}`}
           >
-            <ul className="navbar-nav me-auto mb-2 mb-lg-0 gap-lg-1">
+            <ul className="navbar-nav align-items-lg-center me-auto mb-2 mb-lg-0 gap-lg-1">
               {navItems.map((item, idx) => {
-                const hasChildren =
-                  Array.isArray(item.children) && item.children.length > 0
+                const children = Array.isArray(item.children) ? item.children : []
+                const hasChildren = children.length > 0
 
                 if (hasChildren) {
                   const isDropdownOpen = openDropdown === idx
+                  const isDropdownActive = children.some(child =>
+                    isPathActive(child.url)
+                  )
+
                   return (
                     <li
                       key={`${item.label}-${idx}`}
@@ -176,7 +182,9 @@ const Header = ({ location, brand }) => {
                     >
                       <button
                         type="button"
-                        className="nav-link dropdown-toggle btn btn-link text-start"
+                        className={`nav-link dropdown-toggle border-0 bg-transparent text-start${
+                          isDropdownOpen ? " show" : ""
+                        }${isDropdownActive ? " active" : ""}`}
                         aria-expanded={isDropdownOpen}
                         onClick={() =>
                           setOpenDropdown(isDropdownOpen ? null : idx)
@@ -189,8 +197,8 @@ const Header = ({ location, brand }) => {
                           isDropdownOpen ? " show" : ""
                         }`}
                       >
-                        {item.children.map((child, cIdx) => (
-                          <li key={`${child.label}-${cIdx}`}>
+                        {children.map((child, cIdx) => (
+                          <li key={`${child.url || child.label}-${cIdx}`}>
                             {renderNavLink(child, "dropdown-item")}
                           </li>
                         ))}

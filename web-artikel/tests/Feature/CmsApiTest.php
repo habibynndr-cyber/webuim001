@@ -186,4 +186,69 @@ class CmsApiTest extends TestCase
                 && $request['source'] === 'web-artikel';
         });
     }
+
+    public function test_navigation_auto_populates_category_dropdown_and_resolves_numeric_ids(): void
+    {
+        config()->set('cms.api_key', null);
+        config()->set('cms.locale', 'id');
+
+        $author = User::factory()->create();
+
+        $catB = Tag::create(['name' => ['id' => 'Fikih'], 'type' => 'category']);
+        $catA = Tag::create(['name' => ['id' => 'Aqidah'], 'type' => 'category']);
+        Tag::create(['name' => ['id' => 'Bukan Kategori'], 'type' => 'tag']);
+
+        $page = Post::create([
+            'user_id' => $author->id,
+            'title' => ['id' => 'Profil'],
+            'slug' => 'profil',
+            'content' => ['id' => '<p>Profil</p>'],
+            'post_type' => 'page',
+            'status' => 'publish',
+            'published_at' => now()->subDay(),
+        ]);
+
+        Navigation::create([
+            'name' => 'Navigasi Utama',
+            'handle' => 'home-nav',
+            'items' => [
+                'item-home' => [
+                    'label' => 'Beranda',
+                    'type' => 'app_link',
+                    'data' => ['app_code' => 'home'],
+                    'children' => [],
+                ],
+                'item-cat-auto' => [
+                    'label' => 'Kategori',
+                    'type' => 'category_dropdown',
+                    'data' => ['sort' => 'name'],
+                    'children' => [],
+                ],
+                'item-cat-single' => [
+                    'label' => 'Fikih',
+                    'type' => 'category_link',
+                    'data' => ['category_id' => (string) $catB->id],
+                    'children' => [],
+                ],
+                'item-page' => [
+                    'label' => 'Profil',
+                    'type' => 'page_link',
+                    'data' => ['page_id' => (string) $page->id],
+                    'children' => [],
+                ],
+            ],
+        ]);
+
+        $this->getJson('/api/v1/navigations')
+            ->assertOk()
+            ->assertJsonPath('data.0.items.0.url', '/')
+            ->assertJsonPath('data.0.items.1.label', 'Kategori')
+            ->assertJsonCount(2, 'data.0.items.1.children')
+            ->assertJsonPath('data.0.items.1.children.0.label', 'Aqidah')
+            ->assertJsonPath('data.0.items.1.children.0.url', '/kategori/' . $catA->slug)
+            ->assertJsonPath('data.0.items.1.children.1.label', 'Fikih')
+            ->assertJsonPath('data.0.items.1.children.1.url', '/kategori/' . $catB->slug)
+            ->assertJsonPath('data.0.items.2.url', '/kategori/' . $catB->slug)
+            ->assertJsonPath('data.0.items.3.url', '/halaman/profil');
+    }
 }

@@ -1,6 +1,6 @@
 import * as React from "react"
 import { Link, graphql } from "gatsby"
-import CmsLayout from "../components/cms/CmsLayout"
+import Layout from "../components/layout"
 import CmsPostCard from "../components/cms/CmsPostCard"
 import Seo from "../components/seo"
 
@@ -97,7 +97,7 @@ const ArtikelIndexPage = ({ data, location }) => {
   }
 
   return (
-    <CmsLayout location={location}>
+    <Layout location={location} fullWidth showCmsStatus>
       <section className="cms-hero py-5">
         <div className="container">
           <div className="row align-items-center gy-3">
@@ -330,7 +330,7 @@ const ArtikelIndexPage = ({ data, location }) => {
           </nav>
         )}
       </div>
-    </CmsLayout>
+    </Layout>
   )
 }
 

@@ -79,7 +79,7 @@ class CmsController extends Controller
         $navigations = Navigation::query()
             ->orderBy('id')
             ->get()
-            ->map(fn (Navigation $nav) => $this->formatter->formatNavigation($nav))
+            ->map(fn (Navigation $nav) => $this->formatter->formatNavigation($nav, $locale))
             ->values();
 
         return response()->json([
@@ -264,15 +264,17 @@ class CmsController extends Controller
         ]);
     }
 
-    public function navigations(): JsonResponse
+    public function navigations(Request $request): JsonResponse
     {
+        $locale = $this->formatter->locale($request->query('locale'));
+
         $navigations = Navigation::query()
             ->orderBy('id')
             ->get();
 
         return response()->json([
-            'data' => $navigations->map(fn (Navigation $nav) => $this->formatter->formatNavigation($nav))->values(),
-            'meta' => $this->meta($navigations->count(), $this->formatter->locale()),
+            'data' => $navigations->map(fn (Navigation $nav) => $this->formatter->formatNavigation($nav, $locale))->values(),
+            'meta' => $this->meta($navigations->count(), $locale),
         ]);
     }
 

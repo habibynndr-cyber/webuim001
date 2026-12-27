@@ -1,0 +1,113 @@
+/* Utility styles untuk class template Mirga yang tidak tersedia di Bootstrap 5 standar */
+
+.headerRoot {
+  background-color: #ffffff;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.brandLogo {
+  height: 60px;
+}
+
+.brandFallback {
+  font-family: "MontserratVariable", system-ui, -apple-system, sans-serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: #0f766e;
+  letter-spacing: -0.02em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.brandBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 0.5rem;
+  background: linear-gradient(135deg, #065f46 0%, #0f766e 100%);
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.brandMargin {
+  margin-right: 1.5rem;
+}
+
+.burgerMargin {
+  margin-right: 1.5rem;
+}
+
+.searchToggle {
+  margin-right: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.15s ease;
+}
+
+.searchToggle:hover,
+.searchToggleActive {
+  background-color: #f1f5f9 !important;
+}
+
+.desktopSearchPanel {
+  padding-top: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.navLinkActive {
+  color: #0f766e !important;
+  font-weight: 600;
+}
+
+.drawerContainer {
+  z-index: 9999;
+  max-width: 24rem;
+}
+
+.drawerBackdrop {
+  opacity: 0.75;
+}
+
+.drawerNav {
+  padding-top: 1.25rem;
+  padding-bottom: 2.5rem;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+.drawerSearch {
+  padding-top: 1.5rem;
+}
+
+.drawerLinks {
+  padding-top: 2rem;
+  padding-bottom: 2.5rem;
+}
+
+.drawerLinkBtn {
+  font-size: 1.05rem;
+  text-decoration: none;
+}
+
+.drawerLinkBtn:hover {
+  text-decoration: underline;
+}
+
+.drawerSubList {
+  list-style: none;
+  padding-left: 1rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+  border-left: 2px solid #e2e8f0;
+}

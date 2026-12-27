@@ -1,6 +1,6 @@
 import * as React from "react"
 import { graphql } from "gatsby"
-import CmsLayout from "../components/cms/CmsLayout"
+import Layout from "../components/layout"
 import Seo from "../components/seo"
 
 const FaqPage = ({ data, location }) => {
@@ -30,7 +30,7 @@ const FaqPage = ({ data, location }) => {
   }, [allFaqs, searchQuery, selectedTag])
 
   return (
-    <CmsLayout location={location}>
+    <Layout location={location} fullWidth showCmsStatus>
       <section className="cms-hero py-5">
         <div className="container">
           <div className="row align-items-center gy-3">
@@ -143,7 +143,7 @@ const FaqPage = ({ data, location }) => {
           </div>
         )}
       </div>
-    </CmsLayout>
+    </Layout>
   )
 }
 

@@ -1,6 +1,6 @@
 import * as React from "react"
 import { Link, graphql } from "gatsby"
-import CmsLayout from "../components/cms/CmsLayout"
+import Layout from "../components/layout"
 import CmsPostCard from "../components/cms/CmsPostCard"
 import Seo from "../components/seo"
 
@@ -16,7 +16,7 @@ const CmsTaxonomyTemplate = ({ data, pageContext, location }) => {
   const label = tagType === "category" ? "Kategori" : "Tag"
 
   return (
-    <CmsLayout location={location}>
+    <Layout location={location} fullWidth showCmsStatus>
       <section className="cms-hero py-5">
         <div className="container">
           <span className="badge bg-light text-success mb-2">{label}</span>
@@ -54,7 +54,7 @@ const CmsTaxonomyTemplate = ({ data, pageContext, location }) => {
           </div>
         )}
       </div>
-    </CmsLayout>
+    </Layout>
   )
 }
 

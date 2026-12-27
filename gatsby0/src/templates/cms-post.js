@@ -1,6 +1,6 @@
 import * as React from "react"
 import { Link, graphql } from "gatsby"
-import CmsLayout from "../components/cms/CmsLayout"
+import Layout from "../components/layout"
 import CmsImage from "../components/cms/CmsImage"
 import Seo from "../components/seo"
 
@@ -23,7 +23,7 @@ const CmsPostTemplate = ({ data, location }) => {
   const next = data.next
 
   return (
-    <CmsLayout location={location}>
+    <Layout location={location} fullWidth showCmsStatus>
       <div className="container py-4 py-md-5" style={{ maxWidth: "880px" }}>
         <nav aria-label="breadcrumb" className="mb-3">
           <ol className="breadcrumb small">
@@ -139,7 +139,7 @@ const CmsPostTemplate = ({ data, location }) => {
           </div>
         </nav>
       </div>
-    </CmsLayout>
+    </Layout>
   )
 }
 

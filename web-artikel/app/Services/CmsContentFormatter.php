@@ -237,21 +237,23 @@ class CmsContentFormatter
         ];
     }
 
-    public function formatNavigation(Navigation $navigation): array
+    public function formatNavigation(Navigation $navigation, ?string $locale = null): array
     {
+        $locale = $this->locale($locale);
         $items = is_array($navigation->items) ? $navigation->items : [];
 
         return [
             'id' => $navigation->id,
             'name' => $navigation->name,
             'handle' => $navigation->handle,
-            'items' => $this->normalizeNavigationItems($items),
+            'items' => $this->normalizeNavigationItems($items, $locale),
             'updated_at' => $navigation->updated_at?->toIso8601String(),
         ];
     }
 
-    protected function normalizeNavigationItems(array $items): array
+    protected function normalizeNavigationItems(array $items, ?string $locale = null): array
     {
+        $locale = $this->locale($locale);
         $normalized = [];
 
         foreach ($items as $item) {
@@ -261,15 +263,19 @@ class CmsContentFormatter
 
             $type = $item['type'] ?? 'external-link';
             $data = is_array($item['data'] ?? null) ? $item['data'] : [];
-            $children = is_array($item['children'] ?? null)
-                ? $this->normalizeNavigationItems($item['children'])
+            $manualChildren = is_array($item['children'] ?? null)
+                ? $this->normalizeNavigationItems($item['children'], $locale)
                 : [];
+
+            $children = $type === 'category_dropdown'
+                ? $this->buildCategoryDropdownChildren($data, $locale, $manualChildren)
+                : $manualChildren;
 
             $normalized[] = [
                 'label' => (string) ($item['label'] ?? ''),
                 'type' => $type,
-                'url' => $this->resolveNavigationUrl($type, $data),
-                'target' => (string) ($data['target'] ?? '_self'),
+                'url' => $this->resolveNavigationUrl($type, $data, $locale),
+                'target' => trim((string) ($data['target'] ?? '')) ?: '_self',
                 'children' => $children,
             ];
         }
@@ -277,20 +283,118 @@ class CmsContentFormatter
         return $normalized;
     }
 
-    protected function resolveNavigationUrl(string $type, array $data): string
+    /**
+     * @param  array<string, mixed>  $data
+     * @param  array<int, array<string, mixed>>  $manualChildren
+     * @return array<int, array<string, mixed>>
+     */
+    protected function buildCategoryDropdownChildren(array $data, string $locale, array $manualChildren = []): array
     {
+        $sort = (string) ($data['sort'] ?? 'name');
+
+        $tags = Tag::query()
+            ->where('type', 'category')
+            ->orderBy('order_column')
+            ->orderBy('id')
+            ->get();
+
+        $seenSlugs = [];
+        $categories = [];
+
+        foreach ($tags as $tag) {
+            $slug = trim($this->translate($tag, 'slug', $locale));
+            if ($slug === '' || isset($seenSlugs[$slug])) {
+                continue;
+            }
+
+            $seenSlugs[$slug] = true;
+            $name = trim($this->translate($tag, 'name', $locale));
+
+            $categories[] = [
+                'label' => $name !== '' ? $name : $slug,
+                'type' => 'category_link',
+                'url' => '/kategori/' . ltrim($slug, '/'),
+                'target' => '_self',
+                'children' => [],
+            ];
+        }
+
+        if ($sort === 'name') {
+            usort($categories, fn (array $a, array $b) => strcasecmp($a['label'], $b['label']));
+        }
+
+        foreach ($manualChildren as $child) {
+            $childUrl = (string) ($child['url'] ?? '');
+            $alreadyExists = false;
+            foreach ($categories as $existing) {
+                if ($existing['url'] === $childUrl) {
+                    $alreadyExists = true;
+                    break;
+                }
+            }
+            if (! $alreadyExists) {
+                $categories[] = $child;
+            }
+        }
+
+        return $categories;
+    }
+
+    protected function resolveNavigationUrl(string $type, array $data, ?string $locale = null): string
+    {
+        $locale = $this->locale($locale);
+
         return match ($type) {
-            'page-link' => isset($data['page_id']) ? '/halaman/' . ltrim((string) $data['page_id'], '/') : '/artikel',
-            'post-link' => isset($data['post_id']) ? '/artikel/' . ltrim((string) $data['post_id'], '/') : '/artikel',
-            'category-link' => isset($data['category_id']) ? '/kategori/' . ltrim((string) $data['category_id'], '/') : '/artikel',
-            'library-link' => '/library',
+            'page_link', 'page-link' => $this->resolvePostOrPageUrl($data['page_id'] ?? null, '/halaman/', '/artikel'),
+            'post_link', 'post-link' => $this->resolvePostOrPageUrl($data['post_id'] ?? null, '/artikel/', '/artikel'),
+            'category_link', 'category-link' => $this->resolveCategoryUrl($data['category_id'] ?? null, $locale),
+            'category_dropdown' => '#',
+            'library_link', 'library-link' => '/library',
             'app_link' => match ($data['app_code'] ?? '') {
+                'home' => '/',
                 'blog' => '/artikel',
                 'faq' => '/faq',
                 'libraries' => '/library',
                 default => '/',
             },
-            default => (string) ($data['url'] ?? '/'),
+            default => trim((string) ($data['url'] ?? '')) !== '' ? (string) $data['url'] : '/',
         };
+    }
+
+    protected function resolvePostOrPageUrl(mixed $identifier, string $prefix, string $fallback): string
+    {
+        if ($identifier === null || trim((string) $identifier) === '') {
+            return $fallback;
+        }
+
+        $value = trim((string) $identifier);
+        if (ctype_digit($value)) {
+            $slug = Post::query()->whereKey((int) $value)->value('slug');
+            if (is_string($slug) && trim($slug) !== '') {
+                return $prefix . ltrim($slug, '/');
+            }
+        }
+
+        return $prefix . ltrim($value, '/');
+    }
+
+    protected function resolveCategoryUrl(mixed $identifier, string $locale): string
+    {
+        if ($identifier === null || trim((string) $identifier) === '') {
+            return '/artikel';
+        }
+
+        $value = trim((string) $identifier);
+        if (ctype_digit($value)) {
+            $tag = Tag::query()->find((int) $value);
+            if ($tag instanceof Tag) {
+                $slug = trim($this->translate($tag, 'slug', $locale));
+                if ($slug !== '') {
+                    return '/kategori/' . ltrim($slug, '/');
+                }
+            }
+        }
+
+        return '/kategori/' . ltrim($value, '/');
     }
 }

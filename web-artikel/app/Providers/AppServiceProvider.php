@@ -36,21 +36,59 @@ class AppServiceProvider extends ServiceProvider
         }
 
         Filament::serving(function () {
+            if (! app('filament')->hasPlugin('zeus-sky')) {
+                return;
+            }
+
             SkyPlugin::get()
                 ->itemType(
-                    __('App link'),
+                    'Halaman Utama Situs',
                     [
                         Select::make('app_code')
-                            ->label(__('Select App'))
+                            ->label('Pilih Halaman')
                             ->options([
-                                'blog' => __('Blog homepage'),
-                                'contact' => __('Contact us page'),
-                                'faq' => __('Faq page'),
-                                'libraries' => __('Libraries page'),
-                                'forms' => __('Forms page'),
-                            ]),
+                                'home' => 'Beranda (/)',
+                                'blog' => 'Daftar Artikel (/artikel)',
+                                'faq' => 'FAQ (/faq)',
+                                'libraries' => 'Library (/library)',
+                            ])
+                            ->required(),
                     ],
                     'app_link'
+                )
+                ->itemType(
+                    'Dropdown Kategori (Otomatis dari Tags)',
+                    [
+                        Select::make('sort')
+                            ->label('Urutan Kategori')
+                            ->options([
+                                'name' => 'Berdasarkan Nama (A-Z)',
+                                'order' => 'Berdasarkan Urutan di CMS',
+                            ])
+                            ->default('name')
+                            ->selectablePlaceholder(false)
+                            ->helperText('Otomatis mengambil seluruh kategori (Tags bertipe Category) sebagai submenu dropdown di navbar.'),
+                    ],
+                    'category_dropdown'
+                )
+                ->itemType(
+                    'Kategori Tertentu',
+                    [
+                        Select::make('category_id')
+                            ->label('Pilih Kategori')
+                            ->searchable()
+                            ->options(fn () => Tag::query()
+                                ->where('type', 'category')
+                                ->orderBy('order_column')
+                                ->orderBy('id')
+                                ->get()
+                                ->mapWithKeys(fn (Tag $tag) => [
+                                    $tag->slug => $tag->name,
+                                ])
+                                ->all())
+                            ->required(),
+                    ],
+                    'category_link'
                 );
         });
     }
